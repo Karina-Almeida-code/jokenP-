@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>JokenPô</title>
+</head>
+
+<body>
+
+    <div class="jokenPô">
+
+        <h2>JokenPô</h2>
+        
+        <div>
+            <button class="pedra" onclick="playHuman('pedra')">&#x270A;</button>
+            <button class="papel" onclick="playHuman('papel')">&#x270B;</button>
+            <button class="tesoura" onclick="playHuman('tesoura')">&#x270C;</button>
+        </div>
+
+        <p class="result"></p>
+
+        <p>Placar do humano: <span class="human-score">0</span></p>
+        <p>Placar do Computador: <span class="machine-score">0</span></p>
+
+<button class="reset" onclick="resetGame()">Reiniciar</button>
+
+    </div>
+
+    <script src="scripty.js"></script>
+</body>
+
+</html>
